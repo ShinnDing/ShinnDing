@@ -60,6 +60,6 @@ I'm an Identity & Access Management engineer building secure, scalable identity 
 
 ---
 
-### 🐕🎸🎤 Off the clock
+### 🐕🎸🎤 Fun Facts
 
 When I'm not thinking about key management, I'm probably walking the dog, writing songs and playing guitar, or singing karaoke.
