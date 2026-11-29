@@ -12,7 +12,7 @@ I'm an Identity & Access Management engineer building secure, scalable identity 
 
 ---
 
-### 🪪 Identity & security
+### 🪪 Identity & Security
 
 ![PKI](https://img.shields.io/badge/PKI-2C3E50?style=for-the-badge)
 ![SSO](https://img.shields.io/badge/SSO-0052CC?style=for-the-badge)
@@ -26,7 +26,7 @@ I'm an Identity & Access Management engineer building secure, scalable identity 
 ![mTLS](https://img.shields.io/badge/mTLS-006699?style=for-the-badge)
 ![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=for-the-badge&logo=openssl&logoColor=white)
 
-### 🛠️ Tech stack
+### 🛠️ Tech Stack
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -60,6 +60,6 @@ I'm an Identity & Access Management engineer building secure, scalable identity 
 
 ---
 
-### 🐕🎸🎤 Fun Facts
+### 🐶 Fun Facts
 
 When I'm not thinking about key management, I'm probably walking the dog, writing songs and playing guitar, or singing karaoke.
