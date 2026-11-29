@@ -1,7 +1,7 @@
 ## Hi, I'm Stephanie! 👋
 
-I'm an Identity & Access Management Engineer building secure, scalable identity systems, from PKI modernization to authentication architecture. I'm also an IEEE-published researcher in post-quantum cryptography and presented my work on CRYSTALS-Kyber at VCRIS 2025 in Hanoi, Vietnam. 🌏
-
+🔬 **IEEE Author** — [CRYSTALS-Kyber KEM Decapsulation with Single-Point Pseudo-Random Cache Flushing](https://ieeexplore.ieee.org/document/11250566)  
+📊 **Result** — 100% prevention of cache side-channel attacks with 6.2% better performance, in controlled experiments
 ---
 
 🔐 **IAM Engineer** — PKI · SSO · Zero Trust  
