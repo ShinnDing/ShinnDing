@@ -1,14 +1,18 @@
 ## Hi, I'm Stephanie! 👋
 
-🔬 **IEEE Author** — [CRYSTALS-Kyber KEM Decapsulation with Single-Point Pseudo-Random Cache Flushing](https://ieeexplore.ieee.org/document/11250566)  
-📊 **Result** — 100% prevention of cache side-channel attacks with 6.2% better performance, in controlled experiments
+I'm an Identity & Access Management Engineer building secure, scalable identity systems, from PKI modernization to authentication architecture. I've done extensive research in post-quantum cryptography, with a focus on CRYSTALS-Kyber. I presented my experimental work at VCRIS 2025 in Hanoi, Vietnam, and the paper was later published by IEEE. 🌏
+
 ---
 
 🔐 **IAM Engineer** — PKI · SSO · Zero Trust  
-🔬 **IEEE Author** — [CRYSTALS-Kyber KEM Decapsulation with Single-Point Pseudo-Random Cache Flushing](https://ieeexplore.ieee.org/document/11250566)  
 👩‍🎓 **M.S. Computer Science** — Metropolitan State University · GPA 3.88  
 🌐 **Website** — [stephanie-shinn.com](https://stephanie-shinn.com/)  
 💼 **Connect** — [LinkedIn](https://www.linkedin.com/in/stephanie-s-shinn/)
+
+---
+
+🔬 **IEEE Author** — [CRYSTALS-Kyber KEM Decapsulation with Single-Point Pseudo-Random Cache Flushing](https://ieeexplore.ieee.org/document/11250566)  
+📊 **Result** — 100% prevention of cache side-channel attacks with 6.2% better performance, in controlled experiments
 
 ---
 
