@@ -1,6 +1,6 @@
 ## Hi, I'm Stephanie! 👋
 
-I'm an Identity & Access Management engineer building secure, scalable identity systems, from PKI modernization to authentication architecture. I'm also an IEEE-published researcher in post-quantum cryptography and presented my work on CRYSTALS-Kyber at VCRIS 2025 in Hanoi, Vietnam. 🌏
+I'm an Identity & Access Management Engineer building secure, scalable identity systems, from PKI modernization to authentication architecture. I'm also an IEEE-published researcher in post-quantum cryptography and presented my work on CRYSTALS-Kyber at VCRIS 2025 in Hanoi, Vietnam. 🌏
 
 ---
 
